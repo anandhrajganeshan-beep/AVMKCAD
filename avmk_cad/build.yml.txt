@@ -1,0 +1,20 @@
+name: Build AVMK CAD
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pyinstaller
+      - run: python tests/test_core.py
+      - run: pyinstaller --noconfirm --noconsole --onedir --name AVMKCAD app.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AVMKCAD-windows
+          path: dist/AVMKCAD

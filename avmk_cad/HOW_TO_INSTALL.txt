@@ -1,0 +1,19 @@
+AVMK CAD - HOW TO INSTALL (Windows)
+
+STEP 1: Install Python (one time only)
+  - Open https://www.python.org/downloads/ and download Python 3.12
+  - Run the installer. TICK the box "Add python.exe to PATH". Click Install.
+
+STEP 2: Extract this ZIP (right-click - Extract All)
+
+STEP 3: Double-click  build_windows.bat
+  - Wait 5 to 10 minutes (internet needed). A black window will show progress.
+  - When it says DONE, open the folder  dist\AVMKCAD  and double-click AVMKCAD.exe
+
+STEP 4: Make a desktop shortcut
+  - Right-click AVMKCAD.exe - Send to - Desktop (create shortcut)
+
+Quick test: start AVMK CAD - File - Import points - choose sample_points.csv
+            then Terrain - Contours.
+
+If any error comes, take a screenshot of the black window and send it to Claude.
